@@ -11,7 +11,7 @@ for (const locale of locales) {
   const folder = path.join(docs, locale);
   const html = fs.readFileSync(path.join(folder, 'index.html'), 'utf8');
   const videos = [...html.matchAll(/<video\b([^>]*)>([\s\S]*?)<\/video>/g)];
-  assert.equal(videos.length, 4, locale + ': release demos plus preserved Watch videos');
+  assert.equal(videos.length, 5, locale + ': release demos plus preserved Watch videos');
   assert.doesNotMatch(html, /video-player\.js|inline-video-start|inline-video-player/);
   assert.match(html, /english-refresh\.css\?v=20261022-system-video/);
   assert.match(html, /video-links\.js\?v=20261022-system-video/);

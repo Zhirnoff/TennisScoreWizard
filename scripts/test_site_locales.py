@@ -39,8 +39,8 @@ class LocalizationCheckTests(unittest.TestCase):
     def test_video_captions_exist_for_every_locale(self):
         for locale in LANGUAGES:
             parsed = page((DOCS / locale / "index.html").read_text())
-            self.assertEqual(len(parsed.video_sources), 4)
-            self.assertEqual(len(parsed.caption_tracks), 4)
+            self.assertEqual(len(parsed.video_sources), 5)
+            self.assertEqual(len(parsed.caption_tracks), 5)
             self.assertIn("../assets/site-refresh-en-20261021/watch-time-machine-30s.mp4", parsed.video_sources)
             for source, language in parsed.caption_tracks:
                 with self.subTest(locale=locale, source=source):
