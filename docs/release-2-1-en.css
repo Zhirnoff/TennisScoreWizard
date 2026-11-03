@@ -1,0 +1,67 @@
+/* Pro 2.1 release presentation. */
+.release21-spotlight .release-spotlight-grid { grid-template-columns: 1fr; gap: 24px; }
+.release21-spotlight .release-spotlight-card { min-width: 0; display: flex; flex-direction: column; }
+.release21-spotlight .release21-film { grid-column: 1 / -1; padding: clamp(16px,2.4vw,28px); }
+.release21-film-copy { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); column-gap: 34px; align-items: start; }
+.release21-film-copy > span { grid-column: 1 / -1; }
+.release21-film-copy h3 { font-size: clamp(23px,2.5vw,31px); margin: 10px 0 20px; }
+.release21-film-copy p { margin: 10px 0 24px; }
+.release21-eyebrow { display: block; color: var(--green,#28ff5f); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; }
+.release21-spotlight .release21-film video,
+.release21-spotlight .release21-film .native-video-link,
+.release21-update-film video,
+.release21-update-film .native-video-link { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 886; object-fit: contain; border-radius: 18px; background: #000; }
+.release21-spotlight .release21-replay video,
+.release21-spotlight .release21-replay .native-video-link { aspect-ratio: 1260 / 886; }
+.release21-media-note { color: #b4bdb6; font-size: 13px; line-height: 1.65; margin: 24px 0 0; max-width: 82ch; }
+.release21-duo { margin: 0 0 80px; padding-top: 22px; scroll-margin-top: 28px; }
+.release21-section-heading { max-width: 810px; margin-bottom: 30px; }
+.release21-section-heading h2 { font-size: clamp(32px,5vw,58px); line-height: 1.08; letter-spacing: -.055em; margin: 14px 0 20px; text-wrap: balance; }
+.release21-section-heading p { color: #b9c1bb; max-width: 72ch; }
+.release21-duo-intro { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 36px; align-items: center; margin-bottom: 26px; }
+.release21-duo-copy { padding: 12px 4px; }
+.release21-duo-copy h3 { font-size: clamp(24px,3vw,34px); line-height: 1.2; letter-spacing: -.035em; margin: 12px 0 18px; }
+.release21-duo-copy p,.release21-duo-copy li { color: #b9c1bb; }
+.release21-duo-copy ul { padding-left: 20px; margin: 22px 0; }
+.release21-duo-copy li+li { margin-top: 12px; }
+.release21-duo-copy a { font-weight: 700; }
+.release21-gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.release21-shot { min-width: 0; margin: 0; padding: 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 26px; background: linear-gradient(145deg,rgba(27,46,31,.65),rgba(6,12,8,.95)); }
+.release21-shot a { display: block; border-radius: 17px; overflow: hidden; background: #000; }
+.release21-shot img { display: block; width: 100%; height: auto; margin: 0; border-radius: inherit; }
+.release21-shot a:focus-visible { outline: 3px solid var(--green,#28ff5f); outline-offset: 4px; }
+.release21-shot figcaption { display: grid; gap: 9px; padding: 18px 8px 10px; }
+.release21-shot figcaption strong { color: #fff; font-size: 18px; line-height: 1.3; letter-spacing: -.02em; }
+.release21-shot figcaption span { color: #b9c1bb; font-size: 14px; line-height: 1.6; }
+.release21-shot-portrait a { display: flex; justify-content: center; height: 440px; }
+.release21-shot-portrait img { width: auto; max-width: 100%; height: 100%; object-fit: contain; }
+.release21-watch-demo { display: grid; grid-template-columns: minmax(0,1fr) minmax(240px,.8fr); gap: 12px 32px; padding: 28px; margin: 28px 0; border: 1px solid rgba(255,255,255,.12); border-radius: 26px; background: rgba(10,20,13,.85); }
+.release21-watch-demo>span,.release21-watch-demo h3,.release21-watch-demo p { grid-column: 1; }
+.release21-watch-demo video,.release21-watch-demo .native-video-link { grid-column: 2; grid-row: 1 / 4; height: 290px; margin: 0; align-self: center; }
+.release21-watch-demo h3 { margin: 0; }
+.release21-watch-demo p { max-width: 60ch; }
+.release21-update > div,.release21-update > p { min-width: 0; }
+.release21-update-film,.release21-update-gallery,.release21-update>.release21-media-note { grid-column: 1 / -1; }
+.release21-update-film { margin-top: 0; border-radius: 20px; overflow: hidden; }
+.release21-update-film p { font-size: 14px; color: #b9c1bb; margin: 14px 0 0; }
+.release21-update .updates-release-title p { color: #b9c1bb; }
+/* Preserve the native iOS media-document playback path on the update page too. */
+.release21-update-film .native-video-link { position: relative; border: 1px solid rgba(255,255,255,.14); }
+.release21-update-film .native-video-link img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media(max-width:900px) {
+ .release21-duo-intro { grid-template-columns: 1fr; gap: 22px; }
+ .release21-duo-copy { padding: 4px 8px 14px; }
+}
+@media(max-width:700px) {
+ .release21-spotlight .release-spotlight-grid,.release21-gallery { grid-template-columns: 1fr; }
+ .release21-film-copy { display: block; }
+ .release21-film-copy h3 { margin-bottom: 12px; }
+ .release21-film-copy p { margin-top: 0; }
+ .release21-watch-demo { display: flex; flex-direction: column; padding: 20px; gap: 14px; }
+ .release21-watch-demo video,.release21-watch-demo .native-video-link { height: 290px; margin: 0 auto; width: 100%; }
+ .release21-duo { margin-bottom: 56px; }
+ .release21-shot { padding: 10px; border-radius: 22px; }
+ .release21-shot figcaption { padding: 16px 6px 10px; }
+ .release21-update { padding: 20px; }
+}
+@media(prefers-reduced-motion:reduce) { .release21-duo { scroll-behavior: auto; } }

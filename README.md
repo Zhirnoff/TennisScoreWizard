@@ -9,9 +9,11 @@ This repository contains the public website, Help Center, Privacy Policy, releas
 - **Standalone** — the complete Apple Watch-only tennis scorekeeper
 - **Pro** — Apple Watch scoring plus an iPhone app for played-match entry, match history, Rivalries, statistics, period recaps, and sharing
 
-Current website versions: Pro 2.0 · Standalone 2.0
+Current website versions: Pro 2.1 · Standalone 2.0
 
-The 2.0 website includes the approved English edition and all thirteen aligned translations, refreshed demonstration media, expanded Help and reviewed accessibility text. Website publication and App Store approval are separate; this repository does not establish the apps' review or release status.
+The Pro 2.1 website update is available in English and all thirteen localized editions. See the [2.1 website release record](release-history/RELEASE-2.1-2.0-WEBSITE.md).
+
+The published 2.0 website includes the approved English edition and all thirteen aligned translations, refreshed demonstration media, expanded Help and reviewed accessibility text. Website publication and App Store approval are separate; this repository does not establish the apps' review or release status.
 
 The English 2.0 site adds an immediately visible latest-release spotlight, Watch scoring, iPhone Time Machine, and Watch Time Machine videos, Time Machine details, and current score displays while preserving month and year recaps on both Watch apps, expanded recaps and shareable cards in Pro on iPhone, period comparisons, achievements, Match Flow and Momentum, and the existing history export and backup tools. Website content and App Store approval are separate; the developer controls app submissions and releases.
 

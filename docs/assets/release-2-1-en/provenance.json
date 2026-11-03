@@ -1,0 +1,202 @@
+{
+  "capture": "Real simulator captures prepared for the Pro 2.1 App Store listing, with deterministic demonstration matches. Capture identity and exact source files are recorded by SHA-256; screenshot UI is not retouched.",
+  "processing": "Responsive WebP derivatives only; screenshot content unchanged. MP4 files are exact copies of the reviewed App Store preview masters.",
+  "assets": [
+    {
+      "name": "duo-matches",
+      "source": "app-store-pro-2.1-duo/upload/01-duo-matches.png",
+      "sourceSha256": "32a2037e1de1124227665a0bcb697752d24187d7cdaf614c5473e70d3ca0b682",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-history",
+      "source": "app-store-pro-2.1-duo/upload/02-duo-history.png",
+      "sourceSha256": "6cc7e71cbf08a0604b06f24aa0e644b48803b35269413b2b43963ed4e2e0ca43",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-match-details",
+      "source": "app-store-pro-2.1-duo/upload/03-duo-match-details.png",
+      "sourceSha256": "47aa398d51628cbe452b3099150a091a0c243cc52f395087abeedbaf887d4708",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-rivalries",
+      "source": "app-store-pro-2.1-duo/upload/04-duo-rivalries.png",
+      "sourceSha256": "54fc87e3cab0e28761591a1af886c1663613f9d208380e47b305ca0e9aa46ee8",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-stats",
+      "source": "app-store-pro-2.1-duo/upload/05-duo-stats.png",
+      "sourceSha256": "fd5df7ec28122842e85b197363c4389d129834db3f52585efb39c99478c6a153",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-calendar",
+      "source": "app-store-pro-2.1-duo/upload/06-duo-calendar.png",
+      "sourceSha256": "0efa9d85a86a79905aaf77264f5a2a2c7fab055cfa87cc39952c85cc320f14c0",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-time-machine",
+      "source": "app-store-pro-2.1-duo/upload/07-duo-time-machine.png",
+      "sourceSha256": "a57b0b3d7b22f7f615e9f40a12aeac45f13eb5fb604592b85b94d8cebfbcebe1",
+      "width": 2853,
+      "height": 2007
+    },
+    {
+      "name": "duo-time-machine-portrait",
+      "source": "app-store-pro-2.1-duo/upload/08-duo-time-machine-portrait.png",
+      "sourceSha256": "6f9bc9aac09b46db2928576635157501a64b16d86f10a69f403f8f9fedc13746",
+      "width": 2007,
+      "height": 2853
+    },
+    {
+      "name": "duo-rivalry-portrait",
+      "source": "app-store-pro-2.1-duo/upload/09-duo-rivalry-portrait.png",
+      "sourceSha256": "3fd26f17cb94e91682e57e33b552adaeda75225de58540e6271af748ef9ae2d4",
+      "width": 2007,
+      "height": 2853
+    },
+    {
+      "name": "duo-outer-history",
+      "source": "app-store-pro-2.1-duo/upload/10-duo-outer-history.png",
+      "sourceSha256": "f8a022e56d08b15d036c38d5edb7567a481788d0f4e2e3f68da02798da076491",
+      "width": 1398,
+      "height": 2034
+    },
+    {
+      "name": "iphone-matches",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/01-matches.png",
+      "sourceSha256": "b16ac661f98aba598b7399b3495523547d179d7ce38de1da70759f083e197b8a",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-match-details",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/02-match-details.png",
+      "sourceSha256": "18b2a3eb1c5e7765d2dd4d9b31c44d48d9effa635870d8e84fab661c74c42ddd",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-match-stats",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/03-match-stats.png",
+      "sourceSha256": "f59b46555ad09833d104e9cb1bfb278f98480db164e11a60f05dce4be281af2f",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-time-machine",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/04-time-machine.png",
+      "sourceSha256": "2a78a496c38f185214238eabc5292298c86a4bc7f0d52d1dc417788247b3a444",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-calendar",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/05-calendar.jpg",
+      "sourceSha256": "34de75b61f55233326f61da8807e58d39a53fa133527858da643ef03a8ff13b1",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-calendar",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/05-calendar.png",
+      "sourceSha256": "1fa1f1253342dc9ae8473ad4342c81b3f28817b82dda65e39914394509c68f70",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-month-recap",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/06-month-recap.jpg",
+      "sourceSha256": "26d12481aafbed6f9007d49493da8b894058b4efa7990d957335653522256529",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-month-recap",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/06-month-recap.png",
+      "sourceSha256": "ee4fe1e2934b9c9d23e5a27200b10c7a997e7937f5f3201a0aa90b0d194dc275",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-year-recap",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/07-year-recap.jpg",
+      "sourceSha256": "3eb8ceb2845b6ecd70d69be9b93db93f38febf41fde57905477eaf3c6ead726d",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-year-recap",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/07-year-recap.png",
+      "sourceSha256": "150c382599c3244c008a300570e7fd228587a3b746cfdbeff738e29e1fb058a3",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-rivalries",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/08-rivalries.jpg",
+      "sourceSha256": "da29063ee1451d8df05b9922a89b68c7faa42e804191c2921fd3c170326195f0",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-rivalries",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/08-rivalries.png",
+      "sourceSha256": "90bd00b1a210284d0e78ddf2150c827be5125d17713648bf2e8215b725669168",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-rivalry-details",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/09-rivalry-details.jpg",
+      "sourceSha256": "42ad2aaf2a8e20459bf6f16f38ea4fb8533995466b93e14ba0bd5b0b915a7eee",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-rivalry-details",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/09-rivalry-details.png",
+      "sourceSha256": "013d21204f0eefd9fbb7d3242bb6c144af767b7cf39c2dea3cd256f2a199e649",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-stats",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/10-stats.jpg",
+      "sourceSha256": "1a3c8be099312fff892dc6ab4037c2985f85727784c9339744eca1048323d437",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "iphone-stats",
+      "source": "app-store-pro-2.1-duo/ordinary-refresh/upload/10-stats.png",
+      "sourceSha256": "668abfbd495a8a4db6927cc059ace774fb1cbc019172a657bb68833daea588cf",
+      "width": 1206,
+      "height": 2622
+    },
+    {
+      "name": "duo-overview",
+      "source": "app-store-pro-2.1-duo/scenario-v3/duo-scenario-29s.mp4",
+      "sha256": "d2598afef2993423df687a1412c8dfa40469510ec1e25a4f89557aa99fe156cf",
+      "bytes": 5198570
+    },
+    {
+      "name": "duo-replay",
+      "output": "duo-replay-full-width.mp4",
+      "crop": "1260:886:330:0",
+      "source": "app-store-pro-2.1-duo/duo-time-machine-28s.mp4",
+      "sha256": "aa6db558348269a367426f9b8b2f19382dc4e5aceeee4f54a128556133071e11",
+      "bytes": 38267715
+    }
+  ]
+}

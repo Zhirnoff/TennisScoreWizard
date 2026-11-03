@@ -8,3 +8,5 @@ These files document what was prepared, checked, and published for each website 
 - [Pro 1.6 / Standalone 1.9 website release](RELEASE-1.6-EN.md)
 
 For future website releases, add a new dated record here. Preserve older version numbers and evidence. If an old record needs a factual correction, append a dated note instead of rewriting it as a current release.
+
+- [Pro 2.1 / Standalone 2.0 — English staging](RELEASE-2.1-2.0-WEBSITE.md)
